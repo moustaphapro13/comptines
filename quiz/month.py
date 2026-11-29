@@ -98,7 +98,7 @@ EPS = [
                  [("peek", SEA + BUGS, 4), ("fact", F("fish", "octopus", "bee", "snail"), 4), ("odd", SEA, FARM + VEH, 3)],
                  [("shadow", SEA + BUGS, 4), ("count", SEA + BUGS, (6, 10), 3), ("sound", ["bee", "fish", "frog", "snake"], ANIM, 2), ("big", SEA, 2)]],
          learn=["sea animals", "bugs and insects", "counting", "colors"]),
-    dict(date="2026-12-18", title="Christmas\nQuiz!", t="Christmas Quiz for Kids", emoji="🎄", theme="xmas",
+    dict(date="2026-12-18", title="Christmas\nQuiz!", t="Christmas Quiz", emoji="🎄", theme="xmas",
          topic="it's a Christmas quiz", show=["xmastree", "gift", "snowman", "reindeer"],
          levels=[[("shadow", XMAS, 4), ("count", ["gift", "bell", "star", "snowflake"], (1, 4), 4), ("color", ["gift", "mitten"], 3)],
                  [("peek", ["snowman", "reindeer", "penguin", "owl"], 3), ("fact", F("star", "reindeer", "bell", "mitten"), 4), ("odd", XMAS, FARM + FRUIT, 4)],
@@ -165,16 +165,16 @@ SH = [  # titre, émoji, thème, recette
     ("Yummy Fruit Shadows!", "🍌", "garden", [("shadow", FRUIT, 3)]),
     ("Count the Strawberries!", "🍓", "garden", [("count", ["strawberry", "cherries", "orange"], (3, 9), 3)]),
     ("Find the Shape!", "🔺", "party", [("shape", SHAPES, 3)]),
-    ("Who Pulls Santa's Sleigh?", "🦌", "xmas", [("fact", F("reindeer", "star", "bell"), 3)]),
     ("Christmas Eve Quiz!", "🌟", "xmas", [("peek", ["snowman", "reindeer", "penguin"], 1), ("count", ["star"], (5, 9), 1), ("shadow", XMAS, 1)]),
     ("Merry Christmas Quiz!", "🎅", "xmas", [("shadow", XMAS, 1), ("color", ["gift"], 1), ("odd", XMAS, FRUIT, 1)]),
+    ("Who Pulls Santa's Sleigh?", "🦌", "xmas", [("fact", F("reindeer", "star", "bell"), 3)]),
     ("Big or Small?", "🐘", "garden", [("big", ANIM, 3)]),
     ("Who Is Hiding in the Forest?", "🦉", "wild", [("peek", ["owl", "bear", "monkey", "frog", "snake"], 3)]),
     ("Farm Animal Sounds!", "🐴", "farm", [("sound", FARM, 3)]),
     ("Smart Animal Quiz!", "🦋", "garden", [("fact", F("owl", "fish", "frog", "bee"), 3)]),
-    ("Count to Ten!", "🔟", "party", [("count", EVERY, (8, 10), 3)]),
     ("New Year's Eve Quiz!", "🎉", "party", [("shadow", EVERY, 1), ("color", ["balloon"], 1), ("count", ["star"], (6, 10), 1)]),
     ("Happy New Year Quiz!", "🎆", "party", [("sound", ANIM, 1), ("shape", SHAPES, 1), ("peek", ANIM, 1)]),
+    ("Count to Ten!", "🔟", "party", [("count", EVERY, (8, 10), 3)]),
 ]
 HOOKS = ["Can you get all three?", "Three questions! Ready? Go!", "Let's play! Can you guess them all?", "Quick quiz time! Ready?"]
 

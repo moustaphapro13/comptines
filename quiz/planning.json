@@ -1,0 +1,310 @@
+[
+ {
+  "id": "s01",
+  "date": "2026-12-03",
+  "time": "11:00",
+  "meta": "out/en/quiz/s01/meta.json",
+  "scheduled": true
+ },
+ {
+  "id": "s02",
+  "date": "2026-12-04",
+  "time": "11:00",
+  "meta": "out/en/quiz/s02/meta.json",
+  "scheduled": true
+ },
+ {
+  "id": "e01",
+  "date": "2026-12-04",
+  "time": "17:00",
+  "meta": "out/en/quiz/e01/meta.json",
+  "scheduled": true
+ },
+ {
+  "id": "s03",
+  "date": "2026-12-05",
+  "time": "11:00",
+  "meta": "out/en/quiz/s03/meta.json",
+  "scheduled": true
+ },
+ {
+  "id": "s04",
+  "date": "2026-12-06",
+  "time": "11:00",
+  "meta": "out/en/quiz/s04/meta.json",
+  "scheduled": true
+ },
+ {
+  "id": "s05",
+  "date": "2026-12-07",
+  "time": "11:00",
+  "meta": "out/en/quiz/s05/meta.json",
+  "scheduled": true
+ },
+ {
+  "id": "e02",
+  "date": "2026-12-07",
+  "time": "17:00",
+  "meta": "out/en/quiz/e02/meta.json",
+  "scheduled": true
+ },
+ {
+  "id": "s06",
+  "date": "2026-12-08",
+  "time": "11:00",
+  "meta": "out/en/quiz/s06/meta.json",
+  "scheduled": true
+ },
+ {
+  "id": "s07",
+  "date": "2026-12-09",
+  "time": "11:00",
+  "meta": "out/en/quiz/s07/meta.json",
+  "scheduled": true
+ },
+ {
+  "id": "e03",
+  "date": "2026-12-09",
+  "time": "17:00",
+  "meta": "out/en/quiz/e03/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s08",
+  "date": "2026-12-10",
+  "time": "11:00",
+  "meta": "out/en/quiz/s08/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s09",
+  "date": "2026-12-11",
+  "time": "11:00",
+  "meta": "out/en/quiz/s09/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "e04",
+  "date": "2026-12-11",
+  "time": "17:00",
+  "meta": "out/en/quiz/e04/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s10",
+  "date": "2026-12-12",
+  "time": "11:00",
+  "meta": "out/en/quiz/s10/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s11",
+  "date": "2026-12-13",
+  "time": "11:00",
+  "meta": "out/en/quiz/s11/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s12",
+  "date": "2026-12-14",
+  "time": "11:00",
+  "meta": "out/en/quiz/s12/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "e05",
+  "date": "2026-12-14",
+  "time": "17:00",
+  "meta": "out/en/quiz/e05/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s13",
+  "date": "2026-12-15",
+  "time": "11:00",
+  "meta": "out/en/quiz/s13/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s14",
+  "date": "2026-12-16",
+  "time": "11:00",
+  "meta": "out/en/quiz/s14/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "e06",
+  "date": "2026-12-16",
+  "time": "17:00",
+  "meta": "out/en/quiz/e06/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s15",
+  "date": "2026-12-17",
+  "time": "11:00",
+  "meta": "out/en/quiz/s15/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s16",
+  "date": "2026-12-18",
+  "time": "11:00",
+  "meta": "out/en/quiz/s16/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "e07",
+  "date": "2026-12-18",
+  "time": "17:00",
+  "meta": "out/en/quiz/e07/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s17",
+  "date": "2026-12-19",
+  "time": "11:00",
+  "meta": "out/en/quiz/s17/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s18",
+  "date": "2026-12-20",
+  "time": "11:00",
+  "meta": "out/en/quiz/s18/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s19",
+  "date": "2026-12-21",
+  "time": "11:00",
+  "meta": "out/en/quiz/s19/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "e08",
+  "date": "2026-12-21",
+  "time": "17:00",
+  "meta": "out/en/quiz/e08/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s20",
+  "date": "2026-12-22",
+  "time": "11:00",
+  "meta": "out/en/quiz/s20/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s21",
+  "date": "2026-12-23",
+  "time": "11:00",
+  "meta": "out/en/quiz/s21/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "e09",
+  "date": "2026-12-23",
+  "time": "17:00",
+  "meta": "out/en/quiz/e09/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s22",
+  "date": "2026-12-24",
+  "time": "11:00",
+  "meta": "out/en/quiz/s22/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s23",
+  "date": "2026-12-25",
+  "time": "11:00",
+  "meta": "out/en/quiz/s23/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "e10",
+  "date": "2026-12-25",
+  "time": "17:00",
+  "meta": "out/en/quiz/e10/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s24",
+  "date": "2026-12-26",
+  "time": "11:00",
+  "meta": "out/en/quiz/s24/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s25",
+  "date": "2026-12-27",
+  "time": "11:00",
+  "meta": "out/en/quiz/s25/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s26",
+  "date": "2026-12-28",
+  "time": "11:00",
+  "meta": "out/en/quiz/s26/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "e11",
+  "date": "2026-12-28",
+  "time": "17:00",
+  "meta": "out/en/quiz/e11/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s27",
+  "date": "2026-12-29",
+  "time": "11:00",
+  "meta": "out/en/quiz/s27/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s28",
+  "date": "2026-12-30",
+  "time": "11:00",
+  "meta": "out/en/quiz/s28/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "e12",
+  "date": "2026-12-30",
+  "time": "17:00",
+  "meta": "out/en/quiz/e12/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s29",
+  "date": "2026-12-31",
+  "time": "11:00",
+  "meta": "out/en/quiz/s29/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s30",
+  "date": "2027-01-01",
+  "time": "11:00",
+  "meta": "out/en/quiz/s30/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "e13",
+  "date": "2027-01-01",
+  "time": "17:00",
+  "meta": "out/en/quiz/e13/meta.json",
+  "scheduled": false
+ },
+ {
+  "id": "s31",
+  "date": "2027-01-02",
+  "time": "11:00",
+  "meta": "out/en/quiz/s31/meta.json",
+  "scheduled": false
+ }
+]

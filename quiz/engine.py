@@ -446,7 +446,7 @@ class Renderer:
                 text(c, "?", bx + 110, by + bh - 150, 170, A.hx("#FFD93B"), ow=14)
         elif ty == "count":
             pos = count_pos(r["n"], L.mode, sg["num"])
-            s = {1: 300, 2: 260, 3: 230, 4: 200, 5: 180, 6: 165, 7: 150, 8: 140, 9: 130, 10: 120}[r["n"]] * (big / 434) * (1.1 if L.mode == "short" else 1.45)
+            s = {1: 300, 2: 260, 3: 230, 4: 200, 5: 180, 6: 165, 7: 150, 8: 140, 9: 130, 10: 120}[r["n"]] * (big / 434) * (1.1 if L.mode == "short" else 1.25)
             for i, (ux, uy) in enumerate(pos):
                 a = sg["t0"] + 0.3 + i * 0.08
                 if t < a:

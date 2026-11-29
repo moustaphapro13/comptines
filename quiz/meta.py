@@ -71,7 +71,7 @@ def meta(ident):
                 "\n\nPerfect for children aged 2 to 6, at home or in the classroom. A new quiz every Monday, Wednesday and Friday!\n\n"
                 + CREDIT + "\n\n#kidsquiz #toddlerlearning #preschool")
         thumb(i, f"{d}/miniature.jpg")
-        m = dict(file=out, title=f"{e['t']} {e['emoji']} Fun Quiz for Kids | Ding & Dang", description=desc,
+        m = dict(file=out, title=(f"{e['t']} {e['emoji']} for Kids & Toddlers | Ding & Dang" if "Quiz" in e["t"] else f"{e['t']} {e['emoji']} Fun Quiz for Kids | Ding & Dang"), description=desc,
                  tags=TAGS + [e["t"].lower().rstrip("!")], lang="en", kind="long", date=e["date"], time="17:00", channel=CH,
                  thumbnail=f"{d}/miniature.jpg", duration=round(q.end, 1))
     else:

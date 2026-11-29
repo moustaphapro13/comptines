@@ -1,6 +1,8 @@
 // Chargement : eval(await (await fetch('https://raw.githubusercontent.com/moustaphapro13/comptines/main/tools/studio_helpers.js')).text())
 // ou à coller (javascript_tool) dans un onglet YouTube Studio de la bonne chaîne, après chaque rechargement de page.
-// Procédure par vidéo :
+// Procédure par vidéo (recommandée) : JS `await __F("out/.../meta.json")` puis `await __A2()` puis `await __B()`,
+//   clavier réel : taper « 4 déc. 2026 » puis touche Entrée, puis JS `await __C("4 déc. 2026", "11:00")`.
+// Ancienne procédure :
 //   1) JS : await __A("out/<lang>/<slug>/<short|long>.json", "16 nov. 2026")   -> doit finir par "ready 16 nov. 2026" (ou "same")
 //   2) clavier : touche Entrée (vraie touche, via l'outil computer key "Return") pour valider la date
 //   3) JS : await __C("16 nov. 2026", "11:00")   -> renvoie la date/heure + le lien ; "STOP ..." = vérifier à l'écran
@@ -63,7 +65,7 @@ window.__A = async (metaPath, label) => {
 };
 // Gros fichiers (épisodes) : __F d'abord (téléchargement), puis __A2(date) — chaque appel reste sous 45 s.
 window.__F = async (metaPath) => { window.__meta = await (await fetch(RAW + metaPath)).json(); window.__blob = await (await fetch(RAW + __meta.file)).blob(); return __meta.file + ' ' + __blob.size; };
-window.__A2 = async (label) => {
+window.__A2 = async () => {
   await __close();
   const meta = __meta, b = __blob; if (!b || b.size < 100000) return 'STOP NOFILE';
   const inp = await __open(); if (!inp) return 'STOP NOOPEN';
@@ -72,7 +74,16 @@ window.__A2 = async (label) => {
   await sleep(13000);
   const f = await __fill(meta);
   if (!f.startsWith(meta.title.slice(0, 10))) return 'STOP FILL ' + f;
-  return f + ' | ' + (await __dateType(label));
+  return f;
+};
+// Ouvre le calendrier et sélectionne le champ date : taper ensuite la date au VRAI clavier puis la vraie touche Entrée.
+window.__B = async () => {
+  const d = document.querySelector('ytcp-uploads-dialog');
+  if (!d.querySelector('#datepicker-trigger')?.offsetParent) { [...d.querySelectorAll('*')].find(e => e.childElementCount === 0 && e.textContent.trim() === 'Programmer' && e.offsetParent)?.click(); await sleep(1200); }
+  let ins = [...document.querySelectorAll('ytcp-date-picker input')].filter(i => i.getBoundingClientRect().width > 0);
+  if (!ins.length) { d.querySelector('#datepicker-trigger').click(); await sleep(1000); __hidePops(); ins = [...document.querySelectorAll('ytcp-date-picker input')].filter(i => i.getBoundingClientRect().width > 0); }
+  if (!ins.length) return 'noinput';
+  const inp = ins[0]; inp.focus(); inp.select(); return 'focus ' + inp.value;
 };
 window.__time = async (time) => {
   const d = document.querySelector('ytcp-uploads-dialog');
